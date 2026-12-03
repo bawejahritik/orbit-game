@@ -1,0 +1,5 @@
+.wrangler/
+.vercel/
+node_modules/
+__pycache__/
+.env*
